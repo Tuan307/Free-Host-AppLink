@@ -3,8 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.fashion.decidepal
-",
+      "package_name": "com.fashion.decidepal",
       "sha256_cert_fingerprints": ["76:2A:BB:21:A0:40:7A:57:7D:45:5A:8A:D2:FE:EF:04:2A:33:21:A4:39:B5:6E:23:EC:71:68:E4:FE:47:02:3B"]
     }
   }
